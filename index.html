@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YK Portfolio</title>
+    <link rel="shortcut icon" href="favicon.ico">
+    <meta name="robots" content="All">
+    <meta name="Yeti" content="index, follow">
+    <meta name="Yeti" content="All">
+    <meta name="googlebot" content="All">
+    <meta name="googlebot" content="index, follow">
+    <meta name="daum" content="All">
+    <meta name="daum" content="index, follow">
+    <meta name="title" content="웹디자이너 - 김유경 포트폴리오">
+    <meta name="description" content="웹디자이너 김유경입니다. 포트폴리오 방문을 환영">
+    <meta name="keywords" content="웹디자이너, 웹퍼블리셔, 대구 디자이너">
+    <meta name="author" content="김유경">
+    <meta name="content-language" content="ko">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="yukyung">
+    <meta property="og:title" content="YUKYUNG">
+    <meta property="og:description" content="glowing with intention">
+    <meta property="og:images" content="images/ykportfolio.png">
+    <meta property="og:images:width" content="400">
+    <meta property="og:images:height" content="300">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="box1">
+                <div class="click-img">
+                    <img src="images/clickicon.png" alt="클릭이미지" width="130">
+                </div>
+                <div class="big-folder">
+                    <img src="images/big-folderimg.png" alt="파일뒷면이미지" width="320">
+                    <img src="images/big-folder2img.png" alt="파일앞면이미지" width="320">
+                </div>
+                <div class="big-foldertxt">
+                    <h2>2026</h2>
+                    <h1>PORTFOLIO</h1>
+                </div>
+            </div>
+            <div class="box2">
+                <div class="box2-1_wrap" data-animation-scroll="true" data-target="#about">
+                    <div class="box2-1">
+                        <img src="images/folderimg.png" alt="미니폴더이미지뒤1" width="100">
+                        <img src="images/folderimg2.png" alt="미니폴더이미지앞1" width="100">
+                        <div class="box2-1_txt">
+                            <h2>About Me</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="box2-2_wrap" data-animation-scroll="true" data-target="#coding">
+                    <div class="box2-2">
+                        <img src="images/folderimg.png" alt="미니폴더이미지뒤2" width="100">
+                        <img src="images/folderimg2.png" alt="미니폴더이미지앞2" width="100">
+                        <div class="box2-2_txt">
+                            <h2>Coding</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="box2-3_wrap" data-animation-scroll="true" data-target="#design">
+                    <div class="box2-3">
+                        <img src="images/folderimg.png" alt="미니폴더이미지뒤3" width="100">
+                        <img src="images/folderimg2.png" alt="미니폴더이미지앞3" width="100">
+                        <div class="box2-3_txt">
+                            <h2>Design</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="box2-4_wrap" data-animation-scroll="true" data-target="#contact">
+                    <div class="box2-4">
+                        <img src="images/folderimg.png" alt="미니폴더이미지뒤4" width="100">
+                        <img src="images/folderimg2.png" alt="미니폴더이미지앞4" width="100">
+                        <div class="box2-4_txt">
+                            <h2>Contact</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="mobileheader">
+            <!-- 1700까지만 기존 헤더 유지하고 모바일 헤더로 바로 바꾸기 (display none 해뒀다가 display block 으로) -->
+            <div class="mobileheaderbox">
+                <div class="mobile1_wrap">
+                    <div class="mobile1" data-animation-scroll="true" data-target="#about">
+                        <img src="images/mobile1_img.png" alt="aboutme이미지" width="80">
+                    </div>
+                </div>
+                <div class="mobile2_wrap">
+                    <div class="mobile2" data-animation-scroll="true" data-target="#coding">
+                        <img src="images/mobile2_img.png" alt="coding이미지" width="80">
+                    </div>
+                </div>
+                <div class="mobile3_wrap">
+                    <div class="mobile3" data-animation-scroll="true" data-target="#design">
+                        <img src="images/mobile3_img.png" alt="design이미지" width="80">
+                    </div>
+                </div>
+                <div class="mobile4_wrap">
+                    <div class="mobile4" data-animation-scroll="true" data-target="#contact">
+                        <img src="images/mobile4_img.png" alt="contact이미지" width="80">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="section1" id="about" data-aos="fade-up">
+            <div class="inner scroll-inner">
+                <div class="title">
+                    <h1>ABOUT ME</h1>
+                    <p>UX/UI를 구현하는 웹 디자이너<br>
+                        '멈추지 않는 학습과 강인한 자기 관리로 결과를 만들어내는 실행가'</p>
+                </div>
+                <div class="main-text">
+                    <img src="images/kimyukyungidphoto.jpeg" alt="증명사진">
+                    <div class="main-text-p">
+                        <p>"한 번 정한 목표는 끝까지 책임지고 성취해내는 강한 의지와 실행력이 저의 가장 큰 장점입니다. <br>다수의 일정을 무리 없이 소화하는 뛰어난 자기관리 능력과 탄탄한
+                            체력을
+                            핵심
+                            자산 삼아, 어떤 상황에서도 흔들림 없이 학습과 업무를 이어 나갈 수 있습니다."</p>
+                        <br>
+                        <br>
+                        <p>머릿속의 디자인을 화면 위 코드로 바로 옮겨낼 수 있는 디자이너입니다.<br>독학으로 포토샵·일러스트 1급을 취득하며 심미적 감각을 익혔고, 철저한 시간 관리를 통해
+                            디자인과 개발 학습을
+                            병행해왔습니다.
+                            <br>현재는 Figma로 기획한 UI를 직접 코드로 구현하는 실무적인 실행력을 보유하고 있습니다.
+                        </p>
+                    </div>
+                </div>
+                <div class="skillandcontact">
+                    <div class="skills">
+                        <div class="skill">
+                            <h2>Coding Skills :</h2>
+                            <img src="images/htmlicon.png" alt="html아이콘" width="28">
+                            <img src="images/cssicon.png" alt="css아이콘" width="28">
+                            <img src="images/jsicon.png" alt="js아이콘" width="28">
+                            <img src="images/jquery.png" alt="jquery아이콘" width="28">
+                        </div>
+                        <div class="design_tools">
+                            <h2>Design & Tools :</h2>
+                            <img src="images/figmaicon.png" alt="피그마아이콘" width="26">
+                            <img src="images/psicon.png" alt="포토샵아이콘" width="26">
+                            <img src="images/aiicon.png" alt="일러스트아이콘" width="28">
+                            <img src="images/notionicon2.png" alt="노션아이콘" width="30">
+                        </div>
+                    </div>
+                    <div class="contact">
+                        <h2>contact</h2>
+                        <p><strong>E-MAIL : </strong>rladbrud7969@naver.com</p>
+                        <p><strong>PHONE : </strong>010-7136-7969</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section2">
+            <div class="section2-inner">
+                <div class="tabtitle">
+                    <h3>Coding</h3>
+                    <h3>Design</h3>
+                </div>
+                <div class="tabmenu">
+                    <div class="co tab">
+                        <div class="page-img on">
+                            <img src="images/codingbg.png" alt="코딩배경이미지">
+                        </div>
+                        <div class="coding-page projectfile" id="coding">
+                            <div class="coding-page-files">
+                                <div class="coding-item" data-aos="fade-up" data-aos-delay="0" data-img="images/mockup1.png" data-title="SKINFOOD"
+                                    data-desc="스킨푸드의 기존 이미지를 현대적인 감각으로 재구성한 리디자인 작업입니다."
+                                    data-tools="HTML CSS JAVASCRIPT ILLUSTRATOR FIGMA AI PS" data-role="기획 및 디자인 100% <br>퍼블리싱 100%"
+                                    data-original="https://theskinfood.com/"
+                                    data-redesign="https://kimyukyung79.github.io/skinfood/">
+                                    <div class="coding-page-filesimg1">
+                                        <img src="images/Frame9.png" alt="코딩메인폴더1" width="350">
+                                    </div>
+                                    <p>Redesign1</p>
+                                </div>
+
+                                <div class="coding-item" data-aos="fade-up" data-aos-delay="120" data-img="images/mockup2.png" data-title="CAFEBENE"
+                                    data-desc="사용자 관점에서 시각적 집중과 경험 흐름을 강화한 리디자인 팀 프로젝트입니다."
+                                    data-tools="HTML CSS JAVASCRIPT ILLUSTRATOR FIGMA AI" data-role="기획 및 디자인 45% <br>퍼블리싱 40%"
+                                    data-original="http://www.caffebene.co.kr/"
+                                    data-redesign="https://kimyukyung79.github.io/caffebene/"
+                                    data-process="https://www.notion.so/2dd5d4b2b0af8067a221c64715ee9a99?source=copy_link"
+                                    data-bg="images/background1-2.png">
+
+                                    <div class="coding-page-filesimg2">
+                                        <img src="images/Frame10.png" alt="코딩메인폴더2" width="350">
+                                    </div>
+                                    <p>Redesign2</p>
+                                </div>
+
+                                <div class="coding-item" data-aos="fade-up" data-aos-delay="240" data-img="images/mockup3.png" data-title="EDIYA"
+                                    data-desc="이디야 공식 홈페이지를 참고하여 제작한 클론코딩 작업물입니다."
+                                    data-tools="HTML CSS JAVASCRIPT ILLUSTRATOR FIGMA " data-role="기획 및 디자인 100% <br>퍼블리싱 100%"
+                                    data-original="https://www.ediya.com/"
+                                    data-clonecoding="https://kimyukyung79.github.io/ediya/"
+                                    data-bg="images/background1-3.png">
+                                    <div class="coding-page-filesimg3">
+                                        <img src="images/Frame11.png" alt="클론코딩1" width="350">
+                                    </div>
+                                    <p>Clone Coding1</p>
+                                </div>
+
+                                <div class="coding-item" data-aos="fade-up" data-aos-delay="360" data-img="images/mockup4.png" data-title="HANSOL"
+                                    data-desc="한솔제지 공식 홈페이지를 참고하여 제작한 클론코딩 작업물입니다."
+                                    data-tools="HTML CSS JAVASCRIPT ILLUSTRATOR FIGMA" data-role="기획 및 디자인 100% <br>퍼블리싱 100%"
+                                    data-original="https://www.hansolpaper.co.kr/"
+                                    data-clonecoding="https://kimyukyung79.github.io/hansolpaper/"
+                                    data-bg="images/background1-4.png">
+                                    <div class="coding-page-filesimg4">
+                                        <img src="images/Frame12.png" alt="클론코딩2" width="350">
+                                    </div>
+                                    <p>Clone Coding2</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="de tab">
+                        <div class="page-img">
+                            <img src="images/designbg.png" alt="디자인배경이미지">
+                        </div>
+                        <div class="design-page projectfile" id="design">
+                            <div class="design-page-files">
+                                <div class="design-item" data-aos="fade-up" data-aos-delay="0" data-title="Banner" data-bg="images/background2-1.png" data-bg-m="images/designmodalresponsive.png"
+                                    data-images='["images/banner1.png","images/banner2.png","images/banner3.png","images/banner4.png"]'>
+                                    <div class="design-img-box">
+                                        <img src="images/Frame13.png" alt="디자인1" height="465">
+                                    </div>
+                                    <p>Banner</p>
+                                </div>
+
+                                <div class="design-item" data-aos="fade-up" data-aos-delay="120" data-title="Card News" data-type="cardnews"
+                                    data-bg="images/background2-2.png" data-bg-m="images/designmodalresponsive2.png"
+                                    data-images='["images/cardnews1.png","images/cardnews2.png"]'>
+                                    <div class="design-img-box">
+                                        <img src="images/Frame14.png" alt="디자인2" height="465">
+                                    </div>
+                                    <p>Card News</p>
+                                </div>
+
+                                <div class="design-item" data-aos="fade-up" data-aos-delay="240" data-title="Detail Page" data-type="scrolltop"
+                                    data-bg="images/background2-3.png" data-bg-m="images/designmodalresponsive3.png"
+                                    data-images='["images/detailpage1.png","images/detailpage2.png","images/detailpage3.png"]'>
+                                    <div class="design-img-box">
+                                        <img src="images/Frame15.png" alt="디자인3" height="465">
+                                    </div>
+                                    <p>Detail Page</p>
+                                </div>
+
+                                <div class="design-item" data-aos="fade-up" data-aos-delay="360" data-title="Landing Page" data-type="scrolltop"
+                                    data-bg="images/background2-4.png" data-bg-m="images/designmodalresponsive4.png"
+                                    data-images='["images/landingpage1.png","images/landing2.png"]'>
+                                    <div class="design-img-box">
+                                        <img src="images/Frame16.png" alt="디자인4" height="465">
+                                    </div>
+                                    <p>Landing Page</p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="coding-modal">
+                <div class="background-wrap">
+                    <div class="background-img">
+                        <img src="images/background2.png" alt="배경이미지">
+                        <button class="close-btn">
+                            <img src="images/x-btn.png" alt="닫기">
+                        </button>
+                    </div>
+                    <div class="card">
+                        <div class="card-inner">
+                            <div class="card-img">
+                                <img src="images/mockup1.png" alt="목업이미지1" id="modalImg">
+                            </div>
+
+                            <div class="card-txt">
+                                <div class="txt-block">
+                                    <h3 id="modalTitle">SKINFOOD</h3>
+                                    <p id="modalDesc">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                </div>
+
+                                <div class="txt-block">
+                                    <h3>TOOLS</h3>
+                                    <p id="modalTools">HTML CSS JAVASCRIPT ILLUSTRATOR</p>
+                                </div>
+
+                                <div class="txt-block">
+                                    <h3>기여도</h3>
+                                    <p id="modalRole">기획 및 디자인 100%<br>퍼블리싱 100%</p>
+                                </div>
+
+                                <div class="btn-wrap">
+                                    <a href="#" class="btn gray" id="modalOriginal">Original</a>
+                                    <a href="#" class="btn blue" id="modalRedesign">Redesign</a>
+                                     <a href="#" class="btn process" id="modalProcess">Process</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-modal">
+                <div class="design-bg-wrap">
+                    <div class="background-img">
+                        <img src="images/background2-1.png" alt="배경이미지">
+                        <button class="close-btn design-close-btn">
+                            <img src="images/x-btn.png" alt="닫기">
+                        </button>
+                    </div>
+
+                    <!-- 🔽 화살표 버튼: 카드 밖, 배경 위 -->
+                    <div class="design-prev"></div>
+                    <div class="design-next"></div>
+
+                    <div class="design-card">
+                        <div class="design-inner">
+                            <div class="design-swiper swiper">
+                                <div class="swiper-wrapper" id="designSwiperWrapper"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-inner">
+            <div class="footerleft">
+                <h1>Contact Me</h1>
+                <div class="email">
+                    <img src="images/fontisto_email.png" alt="이메일이미지" width="25">
+                    <p><strong>E-mail :</strong> rladbrud7969@naver.com</p>
+                </div>
+                <div class="phone">
+                    <img src="images/carbon_phone-filled.png" alt="폰이미지" width="25">
+                    <p><strong>Phone :</strong> 010-7136-7969</p>
+                </div>
+                <div class="notion">
+                    <img src="images/notionicon.png" alt="노션이미지" width="25">
+                    <a href="https://www.notion.so/YUKYUNG-PORTFOLIO-2d85d4b2b0af8044a5e3c4db2c15e8a9?source=copy_link">
+                        <p><strong>notion 바로가기</strong></p>
+                    </a>
+                </div>
+            </div>
+            <p>생각에 머물지 않고 결과로 증명하는 디자이너, <strong>김유경</strong> 입니다.<br>
+                단순한 작업을 넘어, 팀의 목표를 함께 달성하는 든든한 파트너가 되고 싶습니다.</p>
+        </div>
+    </footer>
+    <div class="go-top">
+        <a href="#"><img src="images/gotop.png" alt="고탑이미지"></a>
+    </div>
+
+</body>
+
+</html>
